@@ -1,0 +1,9 @@
+{
+  "name": "NutriBloom",
+  "short_name": "NutriBloom",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFDFB",
+  "theme_color": "#AEEBE8",
+  "description": "Helping healthy habits bloom."
+}
