@@ -257,6 +257,7 @@ textarea { min-height: 94px; resize: vertical; }
 .product-file-input::file-selector-button{border:0;border-radius:999px;background:#ffd1e6;color:#8f3d61;font-weight:900;padding:8px 12px;margin-right:10px;cursor:pointer}
 .backup-import-label{position:relative;overflow:hidden;display:grid;place-items:center}
 .backup-file-input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.scan-status{background:#eefbf9;border-color:#bdece8;color:#2f7772}
 .fitness-card .chip.selected{background:#ffd1e6;border-color:#ff9fc4;color:#8f3d61}
 .weekly-chart svg{width:100%;height:auto;margin-top:8px;background:linear-gradient(180deg,#fff8fb,#effbf8);border:1px solid var(--line);border-radius:18px;padding:8px}
 .weekly-chart .chart-axis{stroke:#b8d9d5;stroke-width:2}
