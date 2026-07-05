@@ -133,7 +133,7 @@ textarea { min-height: 94px; resize: vertical; }
 }
 .nav button { border:0; border-radius: 18px; background: transparent; display:grid; place-items:center; gap:3px; color:#527370; font-size:.72rem; font-weight:800; min-width: 0; padding:4px 2px; transition:background .18s ease, color .18s ease, transform .18s ease; }
 .nav button span:first-child { width:28px; height:24px; border-radius:999px; display:grid; place-items:center; font-size:.86rem; line-height:1; color:#9b5770; background:linear-gradient(135deg,#fff3f8,#ffd9e8); border:1px solid rgba(245,139,177,.28); box-shadow:0 4px 10px rgba(245,139,177,.14); position:relative; }
-.nav button span:first-child::after { content:""; position:absolute; right:3px; top:3px; width:5px; height:5px; border-radius:50%; background:#fff; box-shadow:-8px 10px 0 rgba(255,229,200,.9); opacity:.9; }
+.nav button span:first-child::after { content:none; }
 .nav button.active { background: linear-gradient(180deg,#fff3f8,#e8fbfa); color:#248982; box-shadow: inset 0 0 0 1px rgba(174,235,232,.55); }
 .nav button.active span:first-child { color:white; background:linear-gradient(180deg,var(--pink-deep),#ffb9d2); border-color:rgba(255,255,255,.82); transform:translateY(-1px); }
 .splash, .onboarding-shell { min-height: 100vh; display:grid; place-items:center; padding: 22px; text-align:center; }
@@ -248,3 +248,33 @@ textarea { min-height: 94px; resize: vertical; }
 .pantry-missing{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(135deg,rgba(255,243,248,.9),rgba(231,251,250,.82))}
 .pantry-product{display:grid;grid-template-columns:54px 1fr auto;align-items:center;gap:12px;padding:10px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.74);box-shadow:var(--soft-shadow);margin-bottom:8px}
 .pantry-product-img{width:54px;height:54px;border-radius:16px;object-fit:cover;background:#fff3f8;border:1px solid #ffd6e5;display:grid;place-items:center;color:#57c5bf;font-weight:900}
+.product-photo{margin-top:10px;min-height:118px;border-radius:18px;border:1px dashed #f3b5c9;background:rgba(255,255,255,.72);display:grid;place-items:center;color:#57a9a3;font-weight:900;overflow:hidden}
+.product-photo img{width:100%;height:150px;object-fit:cover}
+.product-photo.empty{background:linear-gradient(135deg,#fff8fb,#e8fbf8)}
+.product-upload{display:grid;gap:8px}
+.product-upload>label{font-weight:800;color:#42706c;font-size:.92rem}
+.product-file-input{padding:10px;background:rgba(255,255,255,.8)}
+.product-file-input::file-selector-button{border:0;border-radius:999px;background:#ffd1e6;color:#8f3d61;font-weight:900;padding:8px 12px;margin-right:10px;cursor:pointer}
+.backup-import-label{position:relative;overflow:hidden;display:grid;place-items:center}
+.backup-file-input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.fitness-card .chip.selected{background:#ffd1e6;border-color:#ff9fc4;color:#8f3d61}
+.weekly-chart svg{width:100%;height:auto;margin-top:8px;background:linear-gradient(180deg,#fff8fb,#effbf8);border:1px solid var(--line);border-radius:18px;padding:8px}
+.weekly-chart .chart-axis{stroke:#b8d9d5;stroke-width:2}
+.weekly-chart polyline{fill:none;stroke:#f39ac1;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 5px 8px rgba(243,154,193,.22))}
+.weekly-chart circle{fill:#8eddd9;stroke:#fff;stroke-width:3}
+.weekly-chart text{font-size:11px;fill:#5f817d;font-weight:800}
+.weekly-chart .axis-title{fill:#2f7772;font-size:12px}
+.full-row{grid-column:1 / -1}
+
+/* NutriBloom V1.4 */
+.notify-bell{position:relative;background:linear-gradient(135deg,#fff3f8,#e7fbfa);color:#f58bb1;font-weight:900}
+.notify-bell span{position:absolute;right:-4px;top:-5px;min-width:18px;height:18px;border-radius:999px;background:#f58bb1;color:white;font-size:.68rem;display:grid;place-items:center;border:2px solid white}
+.treat-boxes{font-size:1.45rem;letter-spacing:5px;color:#f58bb1;margin:8px 0}.insight{background:linear-gradient(135deg,rgba(255,243,248,.88),rgba(231,251,250,.8));color:#42706c;border-color:rgba(174,235,232,.7)}
+.smart-portion{background:linear-gradient(135deg,rgba(231,251,250,.9),rgba(255,243,248,.85))}.smart-portion h2{margin-top:0;color:#238e87}.cookbook-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.recipe-card{padding:14px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(255,243,248,.72));box-shadow:var(--soft-shadow);display:grid;gap:8px}.recipe-card h3{margin:0;color:#238e87}.recipe-illo{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--mint));font-size:1.8rem;box-shadow:var(--soft-shadow)}.stars{display:flex;gap:2px}.star-btn{border:0;background:transparent;color:#d7c6b4;font-size:1.1rem;padding:0 2px;box-shadow:none}.star-btn.on{color:#f4a43d}.planner-day{padding:14px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.78);display:grid;gap:8px}.planner-day strong{color:#238e87}.notice.read{opacity:.68}.kitchen-home-actions{align-items:stretch}
+@media (max-width:760px){.cookbook-grid{grid-template-columns:1fr}.treat-boxes{font-size:1.25rem}}
+.profile-actions{display:flex;align-items:center;gap:10px}
+.profile-actions .avatar{width:88px;height:88px}
+.profile-actions .notify-bell{flex:0 0 auto}
+@media (max-width:760px){.profile-actions .avatar{width:72px;height:72px}}
+.deco-seedling-pot{left:8%;bottom:18px;width:34px;height:38px;border-radius:8px 8px 14px 14px;background:linear-gradient(#ffe5c8,#ffc996);box-shadow:0 5px 10px rgba(82,132,126,.12)}
+.deco-seedling-pot::before{content:"";position:absolute;left:11px;top:-20px;width:12px;height:26px;border-radius:12px 12px 0 12px;background:#bfe8c5;box-shadow:10px 4px 0 #a8e6b6;transform:rotate(-12deg)}
